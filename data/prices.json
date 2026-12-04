@@ -2,11 +2,11 @@
   "purchaseDate": "2026-11-13",
   "asOfDate": "2026-12-03",
   "priceMode": "previous_close",
-  "updatedAt": "2026-12-03T21:55:59.593046+00:00",
+  "updatedAt": "2026-12-04T11:23:04.811582+00:00",
   "quotes": [
     {
       "symbol": "138930.KS",
-      "fetchedAt": "2026-12-03T21:55:57.751436+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.578036+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/138930.KS",
       "basePrice": 13630.0,
@@ -82,7 +82,7 @@
     },
     {
       "symbol": "000660.KS",
-      "fetchedAt": "2026-12-03T21:55:57.762632+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.551509+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000660.KS",
       "basePrice": 1216000.0,
@@ -158,7 +158,7 @@
     },
     {
       "symbol": "IONQ",
-      "fetchedAt": "2026-12-03T21:55:57.738776+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.533236+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/IONQ",
       "basePrice": 28.88,
@@ -230,7 +230,7 @@
     },
     {
       "symbol": "101160.KQ",
-      "fetchedAt": "2026-12-03T21:55:57.758668+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.575461+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/101160.KQ",
       "basePrice": 26850.0,
@@ -306,7 +306,7 @@
     },
     {
       "symbol": "357780.KQ",
-      "fetchedAt": "2026-12-03T21:55:57.852616+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.635906+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/357780.KQ",
       "basePrice": 296000.0,
@@ -382,7 +382,7 @@
     },
     {
       "symbol": "PANW",
-      "fetchedAt": "2026-12-03T21:55:57.871485+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.644762+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/PANW",
       "basePrice": 322.24,
@@ -454,7 +454,7 @@
     },
     {
       "symbol": "105560.KS",
-      "fetchedAt": "2026-12-03T21:55:57.881901+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.724140+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/105560.KS",
       "basePrice": 159000.0,
@@ -530,7 +530,7 @@
     },
     {
       "symbol": "BYND",
-      "fetchedAt": "2026-12-03T21:55:57.899562+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.720124+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BYND",
       "basePrice": 5.38,
@@ -602,7 +602,7 @@
     },
     {
       "symbol": "MSTR",
-      "fetchedAt": "2026-12-03T21:55:57.963107+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.774091+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/MSTR",
       "basePrice": 111.62,
@@ -674,7 +674,7 @@
     },
     {
       "symbol": "000270.KS",
-      "fetchedAt": "2026-12-03T21:55:58.000369+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.770895+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000270.KS",
       "basePrice": 94600.0,
@@ -750,7 +750,7 @@
     },
     {
       "symbol": "LUNR",
-      "fetchedAt": "2026-12-03T21:55:57.991366+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.814198+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LUNR",
       "basePrice": 13.0,
@@ -822,7 +822,7 @@
     },
     {
       "symbol": "036540.KQ",
-      "fetchedAt": "2026-12-03T21:55:58.017314+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.832495+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/036540.KQ",
       "basePrice": 9090.0,
@@ -898,7 +898,7 @@
     },
     {
       "symbol": "BRK-B",
-      "fetchedAt": "2026-12-03T21:55:58.081380+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.903931+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BRK-B",
       "basePrice": 592.94,
@@ -970,7 +970,7 @@
     },
     {
       "symbol": "078930.KS",
-      "fetchedAt": "2026-12-03T21:55:58.122110+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.924749+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/078930.KS",
       "basePrice": 84000.0,
@@ -1046,7 +1046,7 @@
     },
     {
       "symbol": "LLY",
-      "fetchedAt": "2026-12-03T21:55:58.141956+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.973732+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LLY",
       "basePrice": 1443.5,
@@ -1118,7 +1118,7 @@
     },
     {
       "symbol": "CEG",
-      "fetchedAt": "2026-12-03T21:55:58.137115+00:00",
+      "fetchedAt": "2026-12-04T11:23:03.970431+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CEG",
       "basePrice": 280.2,
@@ -1190,7 +1190,7 @@
     },
     {
       "symbol": "310210.KQ",
-      "fetchedAt": "2026-12-03T21:55:58.198084+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.001110+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/310210.KQ",
       "basePrice": 111000.0,
@@ -1266,7 +1266,7 @@
     },
     {
       "symbol": "353200.KS",
-      "fetchedAt": "2026-12-03T21:55:58.232692+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.069412+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/353200.KS",
       "basePrice": 91300.0,
@@ -1342,7 +1342,7 @@
     },
     {
       "symbol": "NVDA",
-      "fetchedAt": "2026-12-03T21:55:58.330296+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.126465+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA",
       "basePrice": 162.85,
@@ -1414,7 +1414,7 @@
     },
     {
       "symbol": "011780.KS",
-      "fetchedAt": "2026-12-03T21:55:58.279774+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.137755+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/011780.KS",
       "basePrice": 97500.0,
@@ -1490,7 +1490,7 @@
     },
     {
       "symbol": "IREN",
-      "fetchedAt": "2026-12-03T21:55:58.307144+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.124095+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/IREN",
       "basePrice": 18.17,
@@ -1562,7 +1562,7 @@
     },
     {
       "symbol": "GEV",
-      "fetchedAt": "2026-12-03T21:55:58.353796+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.164614+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GEV",
       "basePrice": 803.13,
@@ -1634,7 +1634,7 @@
     },
     {
       "symbol": "032830.KS",
-      "fetchedAt": "2026-12-03T21:55:58.412254+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.269024+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/032830.KS",
       "basePrice": 252000.0,
@@ -1710,7 +1710,7 @@
     },
     {
       "symbol": "010120.KS",
-      "fetchedAt": "2026-12-03T21:55:58.438928+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.288126+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/010120.KS",
       "basePrice": 123300.0,
@@ -1786,7 +1786,7 @@
     },
     {
       "symbol": "196170.KQ",
-      "fetchedAt": "2026-12-03T21:55:58.445505+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.297521+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/196170.KQ",
       "basePrice": 176200.0,
@@ -1862,7 +1862,7 @@
     },
     {
       "symbol": "ABBV",
-      "fetchedAt": "2026-12-03T21:55:58.477908+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.269513+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ABBV",
       "basePrice": 295.03,
@@ -1934,7 +1934,7 @@
     },
     {
       "symbol": "083650.KQ",
-      "fetchedAt": "2026-12-03T21:55:58.531267+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.376760+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/083650.KQ",
       "basePrice": 38300.0,
@@ -2076,13 +2076,13 @@
       ],
       "asOf": "2026-12-03T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-03",
       "splitFactor": 8.0
     },
     {
       "symbol": "453340.KS",
-      "fetchedAt": "2026-12-03T21:55:58.582059+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.426147+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/453340.KS",
       "basePrice": 20000.0,
@@ -2158,7 +2158,7 @@
     },
     {
       "symbol": "JOBY",
-      "fetchedAt": "2026-12-03T21:55:58.583288+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.601355+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/JOBY",
       "basePrice": 5.08,
@@ -2230,7 +2230,7 @@
     },
     {
       "symbol": "RKLB",
-      "fetchedAt": "2026-12-03T21:55:58.639128+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.477457+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/RKLB",
       "basePrice": 61.53,
@@ -2302,7 +2302,7 @@
     },
     {
       "symbol": "GILD",
-      "fetchedAt": "2026-12-03T21:55:58.702990+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.524648+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GILD",
       "basePrice": 168.08,
@@ -2374,7 +2374,7 @@
     },
     {
       "symbol": "005930.KS",
-      "fetchedAt": "2026-12-03T21:55:58.775741+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.538120+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/005930.KS",
       "basePrice": 206000.0,
@@ -2450,7 +2450,7 @@
     },
     {
       "symbol": "SNOW",
-      "fetchedAt": "2026-12-03T21:55:58.748618+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.576746+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SNOW",
       "basePrice": 291.0,
@@ -2522,7 +2522,7 @@
     },
     {
       "symbol": "ALB",
-      "fetchedAt": "2026-12-03T21:55:58.840398+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.635458+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ALB",
       "basePrice": 93.53,
@@ -2594,7 +2594,7 @@
     },
     {
       "symbol": "112610.KS",
-      "fetchedAt": "2026-12-03T21:55:58.858865+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.679815+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/112610.KS",
       "basePrice": 46100.0,
@@ -2670,7 +2670,7 @@
     },
     {
       "symbol": "ETN",
-      "fetchedAt": "2026-12-03T21:55:58.889558+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.702588+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ETN",
       "basePrice": 352.97,
@@ -2742,7 +2742,7 @@
     },
     {
       "symbol": "144960.KQ",
-      "fetchedAt": "2026-12-03T21:55:58.888368+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.705861+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/144960.KQ",
       "basePrice": 14220.0,
@@ -2820,12 +2820,12 @@
   "benchmarks": [
     {
       "symbol": "^KS11",
-      "fetchedAt": "2026-12-03T21:55:58.955979+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.778899+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKS11",
       "basePrice": 5290.53,
-      "currentPrice": 5348.86,
-      "returnPct": 1.1025360408125406,
+      "currentPrice": 5518.27,
+      "returnPct": 4.304672688747635,
       "history": [
         {
           "date": "2026-11-13",
@@ -2882,22 +2882,26 @@
         {
           "date": "2026-12-02",
           "returnPct": 1.1025360408125406
+        },
+        {
+          "date": "2026-12-03",
+          "returnPct": 4.304672688747635
         }
       ],
-      "asOf": "2026-12-02T06:30:00+00:00",
-      "status": "stale",
-      "message": "최근 종가 누락: 확인 가격일 2026-12-02, 같은 시장 최근 거래일 2026-12-03. 시장 최근 확인 거래일 2026-12-03 종가가 제공되지 않습니다; 시장 최근 확인 거래일 2026-12-03 종가가 제공되지 않습니다",
-      "priceDate": "2026-12-02",
+      "asOf": "2026-12-03T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-03",
       "splitFactor": 1
     },
     {
       "symbol": "^KQ11",
-      "fetchedAt": "2026-12-03T21:55:58.972217+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.811090+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKQ11",
       "basePrice": 699.66,
-      "currentPrice": 732.2,
-      "returnPct": 4.650830403338779,
+      "currentPrice": 756.13,
+      "returnPct": 8.07106308778549,
       "history": [
         {
           "date": "2026-11-13",
@@ -2954,17 +2958,21 @@
         {
           "date": "2026-12-02",
           "returnPct": 4.650830403338779
+        },
+        {
+          "date": "2026-12-03",
+          "returnPct": 8.07106308778549
         }
       ],
-      "asOf": "2026-12-02T06:30:00+00:00",
-      "status": "stale",
-      "message": "최근 종가 누락: 확인 가격일 2026-12-02, 같은 시장 최근 거래일 2026-12-03. 시장 최근 확인 거래일 2026-12-03 종가가 제공되지 않습니다; 시장 최근 확인 거래일 2026-12-03 종가가 제공되지 않습니다",
-      "priceDate": "2026-12-02",
+      "asOf": "2026-12-03T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-03",
       "splitFactor": 1
     },
     {
       "symbol": "^GSPC",
-      "fetchedAt": "2026-12-03T21:55:59.000432+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.799609+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "basePrice": 7561.67,
@@ -3036,7 +3044,7 @@
     },
     {
       "symbol": "^IXIC",
-      "fetchedAt": "2026-12-03T21:55:59.001338+00:00",
+      "fetchedAt": "2026-12-04T11:23:04.804507+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
       "basePrice": 25136.27,
