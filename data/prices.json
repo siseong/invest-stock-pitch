@@ -1,17 +1,17 @@
 {
   "purchaseDate": "2026-11-13",
-  "asOfDate": "2026-12-03",
+  "asOfDate": "2026-12-04",
   "priceMode": "previous_close",
-  "updatedAt": "2026-12-04T11:23:04.811582+00:00",
+  "updatedAt": "2026-12-05T03:59:40.997785+00:00",
   "quotes": [
     {
       "symbol": "138930.KS",
-      "fetchedAt": "2026-12-04T11:23:03.578036+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.349316+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/138930.KS",
       "basePrice": 13630.0,
-      "currentPrice": 13370.0,
-      "returnPct": -1.9075568598679427,
+      "currentPrice": 13000.0,
+      "returnPct": -4.622157006603079,
       "history": [
         {
           "date": "2026-11-13",
@@ -72,22 +72,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -1.9075568598679427
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -4.622157006603079
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "000660.KS",
-      "fetchedAt": "2026-12-04T11:23:03.551509+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.432366+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000660.KS",
       "basePrice": 1216000.0,
-      "currentPrice": 1337000.0,
-      "returnPct": 9.950657894736835,
+      "currentPrice": 1253000.0,
+      "returnPct": 3.0427631578947345,
       "history": [
         {
           "date": "2026-11-13",
@@ -148,22 +152,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 9.950657894736835
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 3.0427631578947345
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "IONQ",
-      "fetchedAt": "2026-12-04T11:23:03.533236+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.348187+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/IONQ",
       "basePrice": 28.88,
-      "currentPrice": 34.64,
-      "returnPct": 19.944598337950147,
+      "currentPrice": 30.99,
+      "returnPct": 7.306094182825484,
       "history": [
         {
           "date": "2026-11-13",
@@ -220,22 +228,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 19.944598337950147
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 7.306094182825484
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "101160.KQ",
-      "fetchedAt": "2026-12-04T11:23:03.575461+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.353465+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/101160.KQ",
       "basePrice": 26850.0,
-      "currentPrice": 26300.0,
-      "returnPct": -2.0484171322160183,
+      "currentPrice": 24900.0,
+      "returnPct": -7.2625698324022325,
       "history": [
         {
           "date": "2026-11-13",
@@ -296,22 +308,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -2.0484171322160183
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -7.2625698324022325
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "357780.KQ",
-      "fetchedAt": "2026-12-04T11:23:03.635906+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.411043+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/357780.KQ",
       "basePrice": 296000.0,
-      "currentPrice": 268000.0,
-      "returnPct": -9.459459459459463,
+      "currentPrice": 249500.0,
+      "returnPct": -15.709459459459463,
       "history": [
         {
           "date": "2026-11-13",
@@ -372,22 +388,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -9.459459459459463
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -15.709459459459463
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "PANW",
-      "fetchedAt": "2026-12-04T11:23:03.644762+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.404606+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/PANW",
       "basePrice": 322.24,
-      "currentPrice": 461.91,
-      "returnPct": 43.34347070506455,
+      "currentPrice": 466.61,
+      "returnPct": 44.80201092353526,
       "history": [
         {
           "date": "2026-11-13",
@@ -444,22 +464,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 43.34347070506455
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 44.80201092353526
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "105560.KS",
-      "fetchedAt": "2026-12-04T11:23:03.724140+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.416580+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/105560.KS",
       "basePrice": 159000.0,
-      "currentPrice": 150500.0,
-      "returnPct": -5.345911949685533,
+      "currentPrice": 149300.0,
+      "returnPct": -6.100628930817608,
       "history": [
         {
           "date": "2026-11-13",
@@ -520,22 +544,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -5.345911949685533
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -6.100628930817608
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "BYND",
-      "fetchedAt": "2026-12-04T11:23:03.720124+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.457416+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BYND",
       "basePrice": 5.38,
-      "currentPrice": 6.5,
-      "returnPct": 20.817843866171003,
+      "currentPrice": 7.95,
+      "returnPct": 47.76951672862455,
       "history": [
         {
           "date": "2026-11-13",
@@ -592,22 +620,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 20.817843866171003
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 47.76951672862455
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "MSTR",
-      "fetchedAt": "2026-12-04T11:23:03.774091+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.463818+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/MSTR",
       "basePrice": 111.62,
-      "currentPrice": 70.96,
-      "returnPct": -36.427163590754354,
+      "currentPrice": 64.4,
+      "returnPct": -42.304246550797345,
       "history": [
         {
           "date": "2026-11-13",
@@ -664,22 +696,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -36.427163590754354
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -42.304246550797345
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "000270.KS",
-      "fetchedAt": "2026-12-04T11:23:03.770895+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.486669+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000270.KS",
       "basePrice": 94600.0,
-      "currentPrice": 99000.0,
-      "returnPct": 4.651162790697683,
+      "currentPrice": 97900.0,
+      "returnPct": 3.488372093023262,
       "history": [
         {
           "date": "2026-11-13",
@@ -740,22 +776,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 4.651162790697683
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 3.488372093023262
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "LUNR",
-      "fetchedAt": "2026-12-04T11:23:03.814198+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.525019+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LUNR",
       "basePrice": 13.0,
-      "currentPrice": 11.24,
-      "returnPct": -13.538461538461533,
+      "currentPrice": 10.47,
+      "returnPct": -19.461538461538453,
       "history": [
         {
           "date": "2026-11-13",
@@ -812,22 +852,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -13.538461538461533
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -19.461538461538453
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "036540.KQ",
-      "fetchedAt": "2026-12-04T11:23:03.832495+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.518488+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/036540.KQ",
       "basePrice": 9090.0,
-      "currentPrice": 9080.0,
-      "returnPct": -0.11001100110010764,
+      "currentPrice": 8120.0,
+      "returnPct": -10.671067106710675,
       "history": [
         {
           "date": "2026-11-13",
@@ -888,22 +932,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -0.11001100110010764
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -10.671067106710675
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "BRK-B",
-      "fetchedAt": "2026-12-04T11:23:03.903931+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.552860+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BRK-B",
       "basePrice": 592.94,
-      "currentPrice": 574.46,
-      "returnPct": -3.1166728505413688,
+      "currentPrice": 581.95,
+      "returnPct": -1.853475899753776,
       "history": [
         {
           "date": "2026-11-13",
@@ -960,22 +1008,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -3.1166728505413688
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -1.853475899753776
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "078930.KS",
-      "fetchedAt": "2026-12-04T11:23:03.924749+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.553626+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/078930.KS",
       "basePrice": 84000.0,
-      "currentPrice": 82700.0,
-      "returnPct": -1.5476190476190421,
+      "currentPrice": 80000.0,
+      "returnPct": -4.761904761904767,
       "history": [
         {
           "date": "2026-11-13",
@@ -1036,22 +1088,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -1.5476190476190421
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -4.761904761904767
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "LLY",
-      "fetchedAt": "2026-12-04T11:23:03.973732+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.604824+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LLY",
       "basePrice": 1443.5,
-      "currentPrice": 1390.95,
-      "returnPct": -3.6404572220297804,
+      "currentPrice": 1424.07,
+      "returnPct": -1.3460339452719183,
       "history": [
         {
           "date": "2026-11-13",
@@ -1108,22 +1164,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -3.6404572220297804
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -1.3460339452719183
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "CEG",
-      "fetchedAt": "2026-12-04T11:23:03.970431+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.591772+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CEG",
       "basePrice": 280.2,
-      "currentPrice": 263.5,
-      "returnPct": -5.960028551034968,
+      "currentPrice": 248.05,
+      "returnPct": -11.473947180585286,
       "history": [
         {
           "date": "2026-11-13",
@@ -1180,22 +1240,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -5.960028551034968
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -11.473947180585286
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "310210.KQ",
-      "fetchedAt": "2026-12-04T11:23:04.001110+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.605915+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/310210.KQ",
       "basePrice": 111000.0,
-      "currentPrice": 155500.0,
-      "returnPct": 40.09009009009008,
+      "currentPrice": 150500.0,
+      "returnPct": 35.58558558558558,
       "history": [
         {
           "date": "2026-11-13",
@@ -1256,22 +1320,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 40.09009009009008
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 35.58558558558558
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "353200.KS",
-      "fetchedAt": "2026-12-04T11:23:04.069412+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.611057+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/353200.KS",
       "basePrice": 91300.0,
-      "currentPrice": 90900.0,
-      "returnPct": -0.4381161007667056,
+      "currentPrice": 83400.0,
+      "returnPct": -8.652792990142387,
       "history": [
         {
           "date": "2026-11-13",
@@ -1332,22 +1400,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -0.4381161007667056
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -8.652792990142387
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "NVDA",
-      "fetchedAt": "2026-12-04T11:23:04.126465+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.659458+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA",
       "basePrice": 162.85,
-      "currentPrice": 150.57,
-      "returnPct": -7.540681608842492,
+      "currentPrice": 138.81,
+      "returnPct": -14.762050967147678,
       "history": [
         {
           "date": "2026-11-13",
@@ -1404,22 +1476,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -7.540681608842492
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -14.762050967147678
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "011780.KS",
-      "fetchedAt": "2026-12-04T11:23:04.137755+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.686521+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/011780.KS",
       "basePrice": 97500.0,
-      "currentPrice": 97500.0,
-      "returnPct": 0.0,
+      "currentPrice": 93500.0,
+      "returnPct": -4.102564102564099,
       "history": [
         {
           "date": "2026-11-13",
@@ -1480,22 +1556,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -4.102564102564099
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "IREN",
-      "fetchedAt": "2026-12-04T11:23:04.124095+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.658389+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/IREN",
       "basePrice": 18.17,
-      "currentPrice": 16.3,
-      "returnPct": -10.291689598238863,
+      "currentPrice": 14.48,
+      "returnPct": -20.308200330214643,
       "history": [
         {
           "date": "2026-11-13",
@@ -1552,22 +1632,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -10.291689598238863
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -20.308200330214643
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "GEV",
-      "fetchedAt": "2026-12-04T11:23:04.164614+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.669615+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GEV",
       "basePrice": 803.13,
-      "currentPrice": 841.39,
-      "returnPct": 4.763861392302604,
+      "currentPrice": 785.17,
+      "returnPct": -2.2362506692565343,
       "history": [
         {
           "date": "2026-11-13",
@@ -1624,22 +1708,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 4.763861392302604
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -2.2362506692565343
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "032830.KS",
-      "fetchedAt": "2026-12-04T11:23:04.269024+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.722136+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/032830.KS",
       "basePrice": 252000.0,
-      "currentPrice": 280000.0,
-      "returnPct": 11.111111111111116,
+      "currentPrice": 271000.0,
+      "returnPct": 7.539682539682535,
       "history": [
         {
           "date": "2026-11-13",
@@ -1700,22 +1788,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 11.111111111111116
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 7.539682539682535
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "010120.KS",
-      "fetchedAt": "2026-12-04T11:23:04.288126+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.733382+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/010120.KS",
       "basePrice": 123300.0,
-      "currentPrice": 172000.0,
-      "returnPct": 39.49716139497161,
+      "currentPrice": 155700.0,
+      "returnPct": 26.277372262773714,
       "history": [
         {
           "date": "2026-11-13",
@@ -1776,22 +1868,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 39.49716139497161
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 26.277372262773714
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "196170.KQ",
-      "fetchedAt": "2026-12-04T11:23:04.297521+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.724560+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/196170.KQ",
       "basePrice": 176200.0,
-      "currentPrice": 193600.0,
-      "returnPct": 9.875141884222472,
+      "currentPrice": 183000.0,
+      "returnPct": 3.8592508513053403,
       "history": [
         {
           "date": "2026-11-13",
@@ -1852,22 +1948,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 9.875141884222472
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 3.8592508513053403
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "ABBV",
-      "fetchedAt": "2026-12-04T11:23:04.269513+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.749076+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ABBV",
       "basePrice": 295.03,
-      "currentPrice": 285.6,
-      "returnPct": -3.196285123546738,
+      "currentPrice": 289.55,
+      "returnPct": -1.857438226621011,
       "history": [
         {
           "date": "2026-11-13",
@@ -1924,22 +2024,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -3.196285123546738
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -1.857438226621011
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "083650.KQ",
-      "fetchedAt": "2026-12-04T11:23:04.376760+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.789673+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/083650.KQ",
       "basePrice": 38300.0,
-      "currentPrice": 41850.0,
-      "returnPct": 9.268929503916446,
+      "currentPrice": 37500.0,
+      "returnPct": -2.088772845953002,
       "history": [
         {
           "date": "2026-11-13",
@@ -2000,22 +2104,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 9.268929503916446
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -2.088772845953002
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "SNDK",
-      "fetchedAt": "2026-12-03T21:55:58.745631+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.775663+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SNDK",
       "basePrice": 885.04,
-      "currentPrice": 101.12,
-      "returnPct": -8.596221639699896,
+      "currentPrice": 102.46,
+      "returnPct": -7.3849769501943445,
       "history": [
         {
           "date": "2026-11-13",
@@ -2072,22 +2180,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -8.596221639699896
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -7.3849769501943445
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
-      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
-      "priceDate": "2026-12-03",
+      "message": "",
+      "priceDate": "2026-12-04",
       "splitFactor": 8.0
     },
     {
       "symbol": "453340.KS",
-      "fetchedAt": "2026-12-04T11:23:04.426147+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.794321+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/453340.KS",
       "basePrice": 20000.0,
-      "currentPrice": 19380.0,
-      "returnPct": -3.1000000000000028,
+      "currentPrice": 20100.0,
+      "returnPct": 0.49999999999998934,
       "history": [
         {
           "date": "2026-11-13",
@@ -2148,22 +2260,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -3.1000000000000028
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 0.49999999999998934
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "JOBY",
-      "fetchedAt": "2026-12-04T11:23:04.601355+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.805404+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/JOBY",
       "basePrice": 5.08,
-      "currentPrice": 3.94,
-      "returnPct": -22.44094488188977,
+      "currentPrice": 3.74,
+      "returnPct": -26.37795275590551,
       "history": [
         {
           "date": "2026-11-13",
@@ -2220,22 +2336,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -22.44094488188977
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -26.37795275590551
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "RKLB",
-      "fetchedAt": "2026-12-04T11:23:04.477457+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.826097+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/RKLB",
       "basePrice": 61.53,
-      "currentPrice": 60.13,
-      "returnPct": -2.2753128555176305,
+      "currentPrice": 55.93,
+      "returnPct": -9.101251422070533,
       "history": [
         {
           "date": "2026-11-13",
@@ -2292,22 +2412,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -2.2753128555176305
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -9.101251422070533
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "GILD",
-      "fetchedAt": "2026-12-04T11:23:04.524648+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.857314+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GILD",
       "basePrice": 168.08,
-      "currentPrice": 171.8,
-      "returnPct": 2.213231794383619,
+      "currentPrice": 174.92,
+      "returnPct": 4.069490718705371,
       "history": [
         {
           "date": "2026-11-13",
@@ -2364,22 +2488,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 2.213231794383619
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 4.069490718705371
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "005930.KS",
-      "fetchedAt": "2026-12-04T11:23:04.538120+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.865074+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/005930.KS",
       "basePrice": 206000.0,
-      "currentPrice": 201000.0,
-      "returnPct": -2.4271844660194164,
+      "currentPrice": 188800.0,
+      "returnPct": -8.349514563106798,
       "history": [
         {
           "date": "2026-11-13",
@@ -2440,22 +2568,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -2.4271844660194164
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -8.349514563106798
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "SNOW",
-      "fetchedAt": "2026-12-04T11:23:04.576746+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.858212+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SNOW",
       "basePrice": 291.0,
-      "currentPrice": 283.61,
-      "returnPct": -2.5395189003436403,
+      "currentPrice": 293.19,
+      "returnPct": 0.7525773195876218,
       "history": [
         {
           "date": "2026-11-13",
@@ -2512,22 +2644,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -2.5395189003436403
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 0.7525773195876218
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "ALB",
-      "fetchedAt": "2026-12-04T11:23:04.635458+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.900626+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ALB",
       "basePrice": 93.53,
-      "currentPrice": 85.76,
-      "returnPct": -8.307494921415582,
+      "currentPrice": 84.76,
+      "returnPct": -9.376670586977431,
       "history": [
         {
           "date": "2026-11-13",
@@ -2584,22 +2720,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -8.307494921415582
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -9.376670586977431
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "112610.KS",
-      "fetchedAt": "2026-12-04T11:23:04.679815+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.912671+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/112610.KS",
       "basePrice": 46100.0,
-      "currentPrice": 46250.0,
-      "returnPct": 0.32537960954446277,
+      "currentPrice": 43000.0,
+      "returnPct": -6.724511930585686,
       "history": [
         {
           "date": "2026-11-13",
@@ -2660,22 +2800,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 0.32537960954446277
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -6.724511930585686
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "ETN",
-      "fetchedAt": "2026-12-04T11:23:04.702588+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.943704+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ETN",
       "basePrice": 352.97,
-      "currentPrice": 356.01,
-      "returnPct": 0.8612629968552499,
+      "currentPrice": 342.78,
+      "returnPct": -2.8869309006431254,
       "history": [
         {
           "date": "2026-11-13",
@@ -2732,22 +2876,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 0.8612629968552499
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -2.8869309006431254
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "144960.KQ",
-      "fetchedAt": "2026-12-04T11:23:04.705861+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.925875+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/144960.KQ",
       "basePrice": 14220.0,
-      "currentPrice": 11000.0,
-      "returnPct": -22.64416315049227,
+      "currentPrice": 10130.0,
+      "returnPct": -28.762306610407872,
       "history": [
         {
           "date": "2026-11-13",
@@ -2808,24 +2956,28 @@
         {
           "date": "2026-12-03",
           "returnPct": -22.64416315049227
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -28.762306610407872
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     }
   ],
   "benchmarks": [
     {
       "symbol": "^KS11",
-      "fetchedAt": "2026-12-04T11:23:04.778899+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.951862+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKS11",
       "basePrice": 5290.53,
-      "currentPrice": 5518.27,
-      "returnPct": 4.304672688747635,
+      "currentPrice": 5241.55,
+      "returnPct": -0.9258051650779753,
       "history": [
         {
           "date": "2026-11-13",
@@ -2886,22 +3038,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 4.304672688747635
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -0.9258051650779753
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "^KQ11",
-      "fetchedAt": "2026-12-04T11:23:04.811090+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.962360+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKQ11",
       "basePrice": 699.66,
-      "currentPrice": 756.13,
-      "returnPct": 8.07106308778549,
+      "currentPrice": 711.39,
+      "returnPct": 1.6765285996055201,
       "history": [
         {
           "date": "2026-11-13",
@@ -2962,22 +3118,26 @@
         {
           "date": "2026-12-03",
           "returnPct": 8.07106308778549
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": 1.6765285996055201
         }
       ],
-      "asOf": "2026-12-03T06:30:00+00:00",
+      "asOf": "2026-12-04T06:30:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "^GSPC",
-      "fetchedAt": "2026-12-04T11:23:04.799609+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.978769+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "basePrice": 7561.67,
-      "currentPrice": 7405.98,
-      "returnPct": -2.0589367163602823,
+      "currentPrice": 7297.07,
+      "returnPct": -3.4992270226021582,
       "history": [
         {
           "date": "2026-11-13",
@@ -3034,22 +3194,26 @@
         {
           "date": "2026-12-03",
           "returnPct": -2.0589367163602823
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -3.4992270226021582
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     },
     {
       "symbol": "^IXIC",
-      "fetchedAt": "2026-12-04T11:23:04.804507+00:00",
+      "fetchedAt": "2026-12-05T03:59:40.997191+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
       "basePrice": 25136.27,
-      "currentPrice": 24773.02,
-      "returnPct": -1.4451229239660468,
+      "currentPrice": 24186.78,
+      "returnPct": -3.7773703099147182,
       "history": [
         {
           "date": "2026-11-13",
@@ -3106,12 +3270,16 @@
         {
           "date": "2026-12-03",
           "returnPct": -1.4451229239660468
+        },
+        {
+          "date": "2026-12-04",
+          "returnPct": -3.7773703099147182
         }
       ],
-      "asOf": "2026-12-03T21:00:00+00:00",
+      "asOf": "2026-12-04T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-03",
+      "priceDate": "2026-12-04",
       "splitFactor": 1
     }
   ]
