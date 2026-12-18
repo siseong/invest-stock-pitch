@@ -89,6 +89,24 @@ class ClosingPriceTests(unittest.TestCase):
         old={'priceDate':'2026-11-25','returnPct':10}
         fresh={'priceDate':'2026-11-25','returnPct':9}
         self.assertEqual(server.prefer_newer_history(fresh,old),fresh)
+    def test_market_wide_missing_closed_bar_is_not_reported_ok(self):
+        stock={'symbol':'KRTEST','market':'KR','currency':'KRW'}
+        chart={'meta':{'currency':'KRW'},'timestamp':[stamp('2026-12-17',0,0),stamp('2026-12-18',0,0)],'indicators':{'quote':[{'close':[100,None]}]}}
+        with patch.object(server,'datetime',wraps=datetime) as clock:
+            clock.now.return_value=datetime.fromisoformat('2026-12-18T15:00:00+00:00')
+            row=server.calculate(stock,'2026-12-17',chart,'2026-12-18')
+        self.assertEqual(row['status'],'stale')
+        self.assertEqual(row['priceDate'],'2026-12-17')
+        self.assertEqual(row['missingCloseDates'],['2026-12-18'])
+        self.assertEqual(row['currentPrice'],100)
+    def test_open_us_session_is_not_a_missing_close(self):
+        chart=self.chart([('2026-12-17',100),('2026-12-18',None)])
+        with patch.object(server,'datetime',wraps=datetime) as clock:
+            clock.now.return_value=datetime.fromisoformat('2026-12-18T15:00:00+00:00')
+            row=server.calculate(self.stock,'2026-12-17',chart,'2026-12-18')
+        self.assertEqual(row['status'],'ok')
+        self.assertEqual(row['priceDate'],'2026-12-17')
+        self.assertNotIn('missingCloseDates',row)
     def test_currency_mismatch(self):
         chart = self.chart([('2026-11-10', 100)])
         chart['meta']['currency'] = 'EUR'

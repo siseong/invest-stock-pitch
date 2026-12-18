@@ -41,10 +41,13 @@ def calculate(stock, purchase_date, chart, as_of_date=None):
     now = datetime.now(timezone.utc).timestamp()
     quotes = chart['indicators']['quote'][0]['close']
     points = []
+    missing_closed_dates = []
     for stamp, close in zip(chart.get('timestamp', []), quotes):
         day = datetime.fromtimestamp(stamp, tz).date()
         closing_time = time(15, 30) if stock['market'] == 'KR' else time(16, 0)
         closed_at = datetime.combine(day, closing_time, tzinfo=tz).timestamp()
+        if purchase_date <= day.isoformat() <= as_of_date and closed_at <= now and not finite(close):
+            missing_closed_dates.append(day.isoformat())
         if day.isoformat() <= max(as_of_date, purchase_date) and closed_at <= now and finite(close):
             points.append({'date': day.isoformat(), 'price': round(close, 2), 'timestamp': closed_at})
     points.sort(key=lambda p: p['timestamp'])
@@ -76,6 +79,9 @@ def calculate(stock, purchase_date, chart, as_of_date=None):
     else:
         history.append({'date': day, 'returnPct': ret})
     result.update(basePrice=base['price'] * factor(day), currentPrice=price, returnPct=ret, history=history, priceDate=day, asOf=datetime.fromtimestamp(stamp, timezone.utc).isoformat(), status='ok', splitFactor=factor(day), message='')
+    missing_latest = sorted({d for d in missing_closed_dates if d > day})
+    if missing_latest:
+        result.update(status='stale', message='마감된 일봉 종가 누락: ' + ', '.join(missing_latest) + '. 마지막 확인 거래일 ' + day + ' 종가를 표시합니다', missingCloseDates=missing_latest)
     return result
 
 def fetch_stock(stock, purchase_date, as_of_date=None, minimum_date=None):
@@ -88,6 +94,7 @@ def fetch_stock(stock, purchase_date, as_of_date=None, minimum_date=None):
         # Bypass a cached, incomplete history only when market peers prove it lags.
         params = urllib.parse.urlencode({'period1': start, 'period2': max(end, start+86400), 'interval': '1d', 'events': 'div,splits', 'includePrePost': 'false', '_': int(datetime.now(timezone.utc).timestamp())})
     errors = []
+    incomplete = None
     for host in ['query1.finance.yahoo.com', 'query2.finance.yahoo.com']:
         try:
             url = 'https://' + host + '/v8/finance/chart/' + urllib.parse.quote(stock['symbol'], safe='') + '?' + params
@@ -100,9 +107,15 @@ def fetch_stock(stock, purchase_date, as_of_date=None, minimum_date=None):
             result = calculate(stock, purchase_date, chart['result'][0], as_of_date)
             if minimum_date and (result.get('priceDate') or '') < minimum_date:
                 raise ValueError('시장 최근 확인 거래일 ' + minimum_date + ' 종가가 제공되지 않습니다')
+            if result.get('status') == 'stale':
+                if incomplete is None or (result.get('priceDate') or '') > (incomplete.get('priceDate') or ''):
+                    incomplete = result
+                continue
             return result
         except Exception as exc:
             errors.append(str(exc))
+    if incomplete is not None:
+        return incomplete
     raise ValueError('; '.join(errors))
 
 def prefer_newer_history(row, previous):
