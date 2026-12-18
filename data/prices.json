@@ -2,16 +2,16 @@
   "purchaseDate": "2026-11-13",
   "asOfDate": "2026-12-18",
   "priceMode": "previous_close",
-  "updatedAt": "2026-12-18T15:33:26.130968+00:00",
+  "updatedAt": "2026-12-18T23:58:17.550173+00:00",
   "quotes": [
     {
       "symbol": "138930.KS",
-      "fetchedAt": "2026-12-18T15:33:25.151481+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.866030+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/138930.KS",
       "basePrice": 13630.0,
-      "currentPrice": 12900.0,
-      "returnPct": -5.355832721936904,
+      "currentPrice": 13050.0,
+      "returnPct": -4.255319148936165,
       "history": [
         {
           "date": "2026-11-13",
@@ -112,25 +112,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -5.355832721936904
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -4.255319148936165
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "000660.KS",
-      "fetchedAt": "2026-12-18T15:33:25.157864+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.862938+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000660.KS",
       "basePrice": 1216000.0,
-      "currentPrice": 1224000.0,
-      "returnPct": 0.6578947368421018,
+      "currentPrice": 1225000.0,
+      "returnPct": 0.7401315789473673,
       "history": [
         {
           "date": "2026-11-13",
@@ -231,25 +232,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 0.6578947368421018
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 0.7401315789473673
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "IONQ",
-      "fetchedAt": "2026-12-18T15:33:25.144317+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.824770+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/IONQ",
       "basePrice": 28.88,
-      "currentPrice": 33.05,
-      "returnPct": 14.439058171745156,
+      "currentPrice": 36.72,
+      "returnPct": 27.146814404432142,
       "history": [
         {
           "date": "2026-11-13",
@@ -346,22 +348,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 14.439058171745156
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 27.146814404432142
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "101160.KQ",
-      "fetchedAt": "2026-12-18T15:33:25.150416+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.842772+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/101160.KQ",
       "basePrice": 26850.0,
-      "currentPrice": 24750.0,
-      "returnPct": -7.8212290502793325,
+      "currentPrice": 24600.0,
+      "returnPct": -8.37988826815642,
       "history": [
         {
           "date": "2026-11-13",
@@ -462,25 +468,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -7.8212290502793325
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -8.37988826815642
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "357780.KQ",
-      "fetchedAt": "2026-12-18T15:33:25.218321+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.884250+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/357780.KQ",
       "basePrice": 296000.0,
-      "currentPrice": 243500.0,
-      "returnPct": -17.73648648648649,
+      "currentPrice": 239500.0,
+      "returnPct": -19.08783783783784,
       "history": [
         {
           "date": "2026-11-13",
@@ -581,25 +588,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -17.73648648648649
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -19.08783783783784
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "PANW",
-      "fetchedAt": "2026-12-18T15:33:25.271811+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.901209+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/PANW",
       "basePrice": 322.24,
-      "currentPrice": 465.99,
-      "returnPct": 44.609607745779535,
+      "currentPrice": 487.45,
+      "returnPct": 51.269240317775555,
       "history": [
         {
           "date": "2026-11-13",
@@ -696,22 +704,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 44.609607745779535
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 51.269240317775555
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "105560.KS",
-      "fetchedAt": "2026-12-18T15:33:25.293670+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.928293+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/105560.KS",
       "basePrice": 159000.0,
-      "currentPrice": 137300.0,
-      "returnPct": -13.647798742138361,
+      "currentPrice": 137500.0,
+      "returnPct": -13.52201257861635,
       "history": [
         {
           "date": "2026-11-13",
@@ -812,25 +824,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -13.647798742138361
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -13.52201257861635
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "BYND",
-      "fetchedAt": "2026-12-18T15:33:25.297908+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.949998+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BYND",
       "basePrice": 5.38,
-      "currentPrice": 7.95,
-      "returnPct": 47.76951672862455,
+      "currentPrice": 6.86,
+      "returnPct": 27.509293680297397,
       "history": [
         {
           "date": "2026-11-13",
@@ -927,22 +940,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 47.76951672862455
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 27.509293680297397
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "MSTR",
-      "fetchedAt": "2026-12-18T15:33:25.326961+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.938297+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/MSTR",
       "basePrice": 111.62,
-      "currentPrice": 58.8,
-      "returnPct": -47.321268589858455,
+      "currentPrice": 59.15,
+      "returnPct": -47.00770471241713,
       "history": [
         {
           "date": "2026-11-13",
@@ -1039,22 +1056,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -47.321268589858455
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -47.00770471241713
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "000270.KS",
-      "fetchedAt": "2026-12-18T15:33:25.339280+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.971036+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000270.KS",
       "basePrice": 94600.0,
-      "currentPrice": 95200.0,
-      "returnPct": 0.634249471458781,
+      "currentPrice": 96300.0,
+      "returnPct": 1.7970401691332016,
       "history": [
         {
           "date": "2026-11-13",
@@ -1155,25 +1176,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 0.634249471458781
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 1.7970401691332016
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "LUNR",
-      "fetchedAt": "2026-12-18T15:33:25.345488+00:00",
+      "fetchedAt": "2026-12-18T23:58:16.985056+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LUNR",
       "basePrice": 13.0,
-      "currentPrice": 9.37,
-      "returnPct": -27.923076923076927,
+      "currentPrice": 10.82,
+      "returnPct": -16.76923076923077,
       "history": [
         {
           "date": "2026-11-13",
@@ -1270,22 +1292,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -27.923076923076927
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -16.76923076923077
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "036540.KQ",
-      "fetchedAt": "2026-12-18T15:33:25.401658+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.034561+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/036540.KQ",
       "basePrice": 9090.0,
-      "currentPrice": 9870.0,
-      "returnPct": 8.580858085808574,
+      "currentPrice": 9570.0,
+      "returnPct": 5.280528052805278,
       "history": [
         {
           "date": "2026-11-13",
@@ -1386,25 +1412,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 8.580858085808574
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 5.280528052805278
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "BRK-B",
-      "fetchedAt": "2026-12-18T15:33:25.412920+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.008211+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BRK-B",
       "basePrice": 592.94,
-      "currentPrice": 566.62,
-      "returnPct": -4.438897696225597,
+      "currentPrice": 576.17,
+      "returnPct": -2.828279421189339,
       "history": [
         {
           "date": "2026-11-13",
@@ -1501,22 +1528,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -4.438897696225597
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -2.828279421189339
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "078930.KS",
-      "fetchedAt": "2026-12-18T15:33:25.427059+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.037216+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/078930.KS",
       "basePrice": 84000.0,
-      "currentPrice": 72600.0,
-      "returnPct": -13.571428571428568,
+      "currentPrice": 70200.0,
+      "returnPct": -16.428571428571427,
       "history": [
         {
           "date": "2026-11-13",
@@ -1617,25 +1648,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -13.571428571428568
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -16.428571428571427
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "LLY",
-      "fetchedAt": "2026-12-18T15:33:25.496031+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.078091+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LLY",
       "basePrice": 1443.5,
-      "currentPrice": 1325.0,
-      "returnPct": -8.20921371666089,
+      "currentPrice": 1315.0,
+      "returnPct": -8.901974367855903,
       "history": [
         {
           "date": "2026-11-13",
@@ -1732,22 +1764,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -8.20921371666089
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -8.901974367855903
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "CEG",
-      "fetchedAt": "2026-12-18T15:33:25.513158+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.071719+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CEG",
       "basePrice": 280.2,
-      "currentPrice": 268.03,
-      "returnPct": -4.343326195574592,
+      "currentPrice": 273.67,
+      "returnPct": -2.3304782298358195,
       "history": [
         {
           "date": "2026-11-13",
@@ -1844,22 +1880,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -4.343326195574592
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -2.3304782298358195
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "310210.KQ",
-      "fetchedAt": "2026-12-18T15:33:25.529894+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.092045+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/310210.KQ",
       "basePrice": 111000.0,
-      "currentPrice": 201000.0,
-      "returnPct": 81.08108108108108,
+      "currentPrice": 208500.0,
+      "returnPct": 87.83783783783782,
       "history": [
         {
           "date": "2026-11-13",
@@ -1960,25 +2000,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 81.08108108108108
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 87.83783783783782
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "353200.KS",
-      "fetchedAt": "2026-12-18T15:33:25.558155+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.090842+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/353200.KS",
       "basePrice": 91300.0,
-      "currentPrice": 85600.0,
-      "returnPct": -6.243154435925524,
+      "currentPrice": 84900.0,
+      "returnPct": -7.009857612267256,
       "history": [
         {
           "date": "2026-11-13",
@@ -2079,25 +2120,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -6.243154435925524
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -7.009857612267256
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "NVDA",
-      "fetchedAt": "2026-12-18T15:33:25.559718+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.172674+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA",
       "basePrice": 162.85,
-      "currentPrice": 137.77,
-      "returnPct": -15.40067546822228,
+      "currentPrice": 141.22,
+      "returnPct": -13.282161498311329,
       "history": [
         {
           "date": "2026-11-13",
@@ -2194,22 +2236,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -15.40067546822228
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -13.282161498311329
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "011780.KS",
-      "fetchedAt": "2026-12-18T15:33:25.582887+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.146211+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/011780.KS",
       "basePrice": 97500.0,
-      "currentPrice": 101600.0,
-      "returnPct": 4.205128205128195,
+      "currentPrice": 102200.0,
+      "returnPct": 4.820512820512812,
       "history": [
         {
           "date": "2026-11-13",
@@ -2310,25 +2356,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 4.205128205128195
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 4.820512820512812
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "IREN",
-      "fetchedAt": "2026-12-18T15:33:25.615720+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.147465+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/IREN",
       "basePrice": 18.17,
-      "currentPrice": 13.19,
-      "returnPct": -27.40781507980188,
+      "currentPrice": 14.18,
+      "returnPct": -21.959273527793076,
       "history": [
         {
           "date": "2026-11-13",
@@ -2425,22 +2472,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -27.40781507980188
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -21.959273527793076
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "GEV",
-      "fetchedAt": "2026-12-18T15:33:25.635333+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.150117+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GEV",
       "basePrice": 803.13,
-      "currentPrice": 805.2,
-      "returnPct": 0.25774158604461306,
+      "currentPrice": 817.66,
+      "returnPct": 1.8091716160521853,
       "history": [
         {
           "date": "2026-11-13",
@@ -2537,22 +2588,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 0.25774158604461306
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 1.8091716160521853
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "032830.KS",
-      "fetchedAt": "2026-12-18T15:33:25.688847+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.212987+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/032830.KS",
       "basePrice": 252000.0,
-      "currentPrice": 262000.0,
-      "returnPct": 3.9682539682539764,
+      "currentPrice": 264500.0,
+      "returnPct": 4.960317460317465,
       "history": [
         {
           "date": "2026-11-13",
@@ -2653,25 +2708,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 3.9682539682539764
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 4.960317460317465
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "010120.KS",
-      "fetchedAt": "2026-12-18T15:33:25.684619+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.219724+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/010120.KS",
       "basePrice": 123300.0,
-      "currentPrice": 151300.0,
-      "returnPct": 22.708840227088412,
+      "currentPrice": 154900.0,
+      "returnPct": 25.628548256285487,
       "history": [
         {
           "date": "2026-11-13",
@@ -2772,25 +2828,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 22.708840227088412
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 25.628548256285487
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "196170.KQ",
-      "fetchedAt": "2026-12-18T15:33:25.691070+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.214091+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/196170.KQ",
       "basePrice": 176200.0,
-      "currentPrice": 177800.0,
-      "returnPct": 0.9080590238365494,
+      "currentPrice": 182400.0,
+      "returnPct": 3.518728717366626,
       "history": [
         {
           "date": "2026-11-13",
@@ -2891,25 +2948,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 0.9080590238365494
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 3.518728717366626
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "ABBV",
-      "fetchedAt": "2026-12-18T15:33:25.718002+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.241364+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ABBV",
       "basePrice": 295.03,
-      "currentPrice": 284.88,
-      "returnPct": -3.440328102226886,
+      "currentPrice": 285.17,
+      "returnPct": -3.3420330135918275,
       "history": [
         {
           "date": "2026-11-13",
@@ -3006,22 +3064,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -3.440328102226886
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -3.3420330135918275
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "083650.KQ",
-      "fetchedAt": "2026-12-18T15:33:25.782957+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.275484+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/083650.KQ",
       "basePrice": 38300.0,
-      "currentPrice": 38250.0,
-      "returnPct": -0.13054830287205776,
+      "currentPrice": 40150.0,
+      "returnPct": 4.830287206266326,
       "history": [
         {
           "date": "2026-11-13",
@@ -3122,25 +3184,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -0.13054830287205776
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 4.830287206266326
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "SNDK",
-      "fetchedAt": "2026-12-18T15:33:25.811059+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.303451+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SNDK",
       "basePrice": 885.04,
-      "currentPrice": 96.55,
-      "returnPct": -12.727108379282292,
+      "currentPrice": 92.32,
+      "returnPct": -16.550664376751335,
       "history": [
         {
           "date": "2026-11-13",
@@ -3237,22 +3300,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -12.727108379282292
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -16.550664376751335
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 8.0
     },
     {
       "symbol": "453340.KS",
-      "fetchedAt": "2026-12-18T15:33:25.817137+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.277014+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/453340.KS",
       "basePrice": 20000.0,
-      "currentPrice": 20050.0,
-      "returnPct": 0.24999999999999467,
+      "currentPrice": 19220.0,
+      "returnPct": -3.9000000000000035,
       "history": [
         {
           "date": "2026-11-13",
@@ -3353,25 +3420,26 @@
         {
           "date": "2026-12-17",
           "returnPct": 0.24999999999999467
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -3.9000000000000035
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "JOBY",
-      "fetchedAt": "2026-12-18T15:33:25.810440+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.300998+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/JOBY",
       "basePrice": 5.08,
-      "currentPrice": 3.36,
-      "returnPct": -33.85826771653544,
+      "currentPrice": 3.78,
+      "returnPct": -25.590551181102374,
       "history": [
         {
           "date": "2026-11-13",
@@ -3468,22 +3536,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -33.85826771653544
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -25.590551181102374
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "RKLB",
-      "fetchedAt": "2026-12-18T15:33:25.875635+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.326228+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/RKLB",
       "basePrice": 61.53,
-      "currentPrice": 56.75,
-      "returnPct": -7.768568178124491,
+      "currentPrice": 59.93,
+      "returnPct": -2.6003575491630126,
       "history": [
         {
           "date": "2026-11-13",
@@ -3580,22 +3652,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -7.768568178124491
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -2.6003575491630126
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "GILD",
-      "fetchedAt": "2026-12-18T15:33:25.880210+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.343966+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GILD",
       "basePrice": 168.08,
-      "currentPrice": 154.56,
-      "returnPct": -8.043788672060925,
+      "currentPrice": 156.56,
+      "returnPct": -6.85387910518801,
       "history": [
         {
           "date": "2026-11-13",
@@ -3692,22 +3768,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -8.043788672060925
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -6.85387910518801
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "005930.KS",
-      "fetchedAt": "2026-12-18T15:33:25.916078+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.374769+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/005930.KS",
       "basePrice": 206000.0,
-      "currentPrice": 179000.0,
-      "returnPct": -13.10679611650486,
+      "currentPrice": 178100.0,
+      "returnPct": -13.543689320388353,
       "history": [
         {
           "date": "2026-11-13",
@@ -3808,25 +3888,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -13.10679611650486
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -13.543689320388353
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "SNOW",
-      "fetchedAt": "2026-12-18T15:33:25.933836+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.360294+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SNOW",
       "basePrice": 291.0,
-      "currentPrice": 285.05,
-      "returnPct": -2.044673539518893,
+      "currentPrice": 294.88,
+      "returnPct": 1.333333333333342,
       "history": [
         {
           "date": "2026-11-13",
@@ -3923,22 +4004,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -2.044673539518893
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": 1.333333333333342
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "ALB",
-      "fetchedAt": "2026-12-18T15:33:25.962879+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.399011+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ALB",
       "basePrice": 93.53,
-      "currentPrice": 82.16,
-      "returnPct": -12.15652731743826,
+      "currentPrice": 81.28,
+      "returnPct": -13.097401903132688,
       "history": [
         {
           "date": "2026-11-13",
@@ -4035,22 +4120,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -12.15652731743826
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -13.097401903132688
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "112610.KS",
-      "fetchedAt": "2026-12-18T15:33:25.955023+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.407888+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/112610.KS",
       "basePrice": 46100.0,
-      "currentPrice": 42200.0,
-      "returnPct": -8.459869848156188,
+      "currentPrice": 41800.0,
+      "returnPct": -9.327548806941433,
       "history": [
         {
           "date": "2026-11-13",
@@ -4151,25 +4240,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -8.459869848156188
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -9.327548806941433
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     },
     {
       "symbol": "ETN",
-      "fetchedAt": "2026-12-18T15:33:26.027771+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.450197+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ETN",
       "basePrice": 352.97,
-      "currentPrice": 331.68,
-      "returnPct": -6.031674079950145,
+      "currentPrice": 335.34,
+      "returnPct": -4.994758761367835,
       "history": [
         {
           "date": "2026-11-13",
@@ -4266,22 +4356,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -6.031674079950145
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -4.994758761367835
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "144960.KQ",
-      "fetchedAt": "2026-12-18T15:33:26.038703+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.478335+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/144960.KQ",
       "basePrice": 14220.0,
-      "currentPrice": 9940.0,
-      "returnPct": -30.098452883263004,
+      "currentPrice": 9860.0,
+      "returnPct": -30.66104078762306,
       "history": [
         {
           "date": "2026-11-13",
@@ -4382,22 +4476,23 @@
         {
           "date": "2026-12-17",
           "returnPct": -30.098452883263004
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -30.66104078762306
         }
       ],
-      "asOf": "2026-12-17T06:30:00+00:00",
-      "status": "stale",
-      "message": "마감된 일봉 종가 누락: 2026-12-18. 마지막 확인 거래일 2026-12-17 종가를 표시합니다",
-      "priceDate": "2026-12-17",
-      "splitFactor": 1,
-      "missingCloseDates": [
-        "2026-12-18"
-      ]
+      "asOf": "2026-12-18T06:30:00+00:00",
+      "status": "ok",
+      "message": "",
+      "priceDate": "2026-12-18",
+      "splitFactor": 1
     }
   ],
   "benchmarks": [
     {
       "symbol": "^KS11",
-      "fetchedAt": "2026-12-18T15:33:26.057328+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.456588+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKS11",
       "basePrice": 5290.53,
@@ -4516,7 +4611,7 @@
     },
     {
       "symbol": "^KQ11",
-      "fetchedAt": "2026-12-18T15:33:26.077827+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.493967+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKQ11",
       "basePrice": 699.66,
@@ -4635,12 +4730,12 @@
     },
     {
       "symbol": "^GSPC",
-      "fetchedAt": "2026-12-18T15:33:26.075914+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.505207+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "basePrice": 7561.67,
-      "currentPrice": 7196.6,
-      "returnPct": -4.827901773021037,
+      "currentPrice": 7301.33,
+      "returnPct": -3.4428902610137757,
       "history": [
         {
           "date": "2026-11-13",
@@ -4737,22 +4832,26 @@
         {
           "date": "2026-12-17",
           "returnPct": -4.827901773021037
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -3.4428902610137757
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "^IXIC",
-      "fetchedAt": "2026-12-18T15:33:26.124057+00:00",
+      "fetchedAt": "2026-12-18T23:58:17.542903+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
       "basePrice": 25136.27,
-      "currentPrice": 24420.18,
-      "returnPct": -2.848831588775902,
+      "currentPrice": 24888.18,
+      "returnPct": -0.9869801684975532,
       "history": [
         {
           "date": "2026-11-13",
@@ -4849,12 +4948,16 @@
         {
           "date": "2026-12-17",
           "returnPct": -2.848831588775902
+        },
+        {
+          "date": "2026-12-18",
+          "returnPct": -0.9869801684975532
         }
       ],
-      "asOf": "2026-12-17T21:00:00+00:00",
+      "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
       "message": "",
-      "priceDate": "2026-12-17",
+      "priceDate": "2026-12-18",
       "splitFactor": 1
     }
   ]
