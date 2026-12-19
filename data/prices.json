@@ -2,11 +2,11 @@
   "purchaseDate": "2026-11-13",
   "asOfDate": "2026-12-18",
   "priceMode": "previous_close",
-  "updatedAt": "2026-12-18T23:58:17.550173+00:00",
+  "updatedAt": "2026-12-19T01:48:58.019154+00:00",
   "quotes": [
     {
       "symbol": "138930.KS",
-      "fetchedAt": "2026-12-18T23:58:16.866030+00:00",
+      "fetchedAt": "2026-12-19T01:48:55.861265+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/138930.KS",
       "basePrice": 13630.0,
@@ -126,7 +126,7 @@
     },
     {
       "symbol": "000660.KS",
-      "fetchedAt": "2026-12-18T23:58:16.862938+00:00",
+      "fetchedAt": "2026-12-19T01:48:55.870086+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000660.KS",
       "basePrice": 1216000.0,
@@ -356,13 +356,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "101160.KQ",
-      "fetchedAt": "2026-12-18T23:58:16.842772+00:00",
+      "fetchedAt": "2026-12-19T01:48:55.867988+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/101160.KQ",
       "basePrice": 26850.0,
@@ -482,7 +482,7 @@
     },
     {
       "symbol": "357780.KQ",
-      "fetchedAt": "2026-12-18T23:58:16.884250+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.008975+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/357780.KQ",
       "basePrice": 296000.0,
@@ -712,13 +712,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "105560.KS",
-      "fetchedAt": "2026-12-18T23:58:16.928293+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.011381+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/105560.KS",
       "basePrice": 159000.0,
@@ -948,7 +948,7 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
@@ -1064,13 +1064,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "000270.KS",
-      "fetchedAt": "2026-12-18T23:58:16.971036+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.163530+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000270.KS",
       "basePrice": 94600.0,
@@ -1300,13 +1300,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "036540.KQ",
-      "fetchedAt": "2026-12-18T23:58:17.034561+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.312784+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/036540.KQ",
       "basePrice": 9090.0,
@@ -1536,13 +1536,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "078930.KS",
-      "fetchedAt": "2026-12-18T23:58:17.037216+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.439684+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/078930.KS",
       "basePrice": 84000.0,
@@ -1772,7 +1772,7 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
@@ -1888,13 +1888,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "310210.KQ",
-      "fetchedAt": "2026-12-18T23:58:17.092045+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.599106+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/310210.KQ",
       "basePrice": 111000.0,
@@ -2014,7 +2014,7 @@
     },
     {
       "symbol": "353200.KS",
-      "fetchedAt": "2026-12-18T23:58:17.090842+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.680787+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/353200.KS",
       "basePrice": 91300.0,
@@ -2244,13 +2244,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "011780.KS",
-      "fetchedAt": "2026-12-18T23:58:17.146211+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.801955+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/011780.KS",
       "basePrice": 97500.0,
@@ -2480,7 +2480,7 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
@@ -2596,13 +2596,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "032830.KS",
-      "fetchedAt": "2026-12-18T23:58:17.212987+00:00",
+      "fetchedAt": "2026-12-19T01:48:56.942633+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/032830.KS",
       "basePrice": 252000.0,
@@ -2722,7 +2722,7 @@
     },
     {
       "symbol": "010120.KS",
-      "fetchedAt": "2026-12-18T23:58:17.219724+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.037990+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/010120.KS",
       "basePrice": 123300.0,
@@ -2842,7 +2842,7 @@
     },
     {
       "symbol": "196170.KQ",
-      "fetchedAt": "2026-12-18T23:58:17.214091+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.078181+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/196170.KQ",
       "basePrice": 176200.0,
@@ -3072,13 +3072,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "083650.KQ",
-      "fetchedAt": "2026-12-18T23:58:17.275484+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.175076+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/083650.KQ",
       "basePrice": 38300.0,
@@ -3308,13 +3308,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 8.0
     },
     {
       "symbol": "453340.KS",
-      "fetchedAt": "2026-12-18T23:58:17.277014+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.214664+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/453340.KS",
       "basePrice": 20000.0,
@@ -3544,7 +3544,7 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
@@ -3660,7 +3660,7 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
@@ -3776,13 +3776,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "005930.KS",
-      "fetchedAt": "2026-12-18T23:58:17.374769+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.448050+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/005930.KS",
       "basePrice": 206000.0,
@@ -4012,7 +4012,7 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
@@ -4128,13 +4128,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "112610.KS",
-      "fetchedAt": "2026-12-18T23:58:17.407888+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.620438+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/112610.KS",
       "basePrice": 46100.0,
@@ -4364,13 +4364,13 @@
       ],
       "asOf": "2026-12-18T21:00:00+00:00",
       "status": "ok",
-      "message": "",
+      "message": "새 조회 응답의 종가 이력이 더 오래되어 기존에 확인한 최신 거래일 종가를 유지합니다",
       "priceDate": "2026-12-18",
       "splitFactor": 1
     },
     {
       "symbol": "144960.KQ",
-      "fetchedAt": "2026-12-18T23:58:17.478335+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.757118+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/144960.KQ",
       "basePrice": 14220.0,
@@ -4492,7 +4492,7 @@
   "benchmarks": [
     {
       "symbol": "^KS11",
-      "fetchedAt": "2026-12-18T23:58:17.456588+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.833767+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKS11",
       "basePrice": 5290.53,
@@ -4611,7 +4611,7 @@
     },
     {
       "symbol": "^KQ11",
-      "fetchedAt": "2026-12-18T23:58:17.493967+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.884480+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKQ11",
       "basePrice": 699.66,
@@ -4730,7 +4730,7 @@
     },
     {
       "symbol": "^GSPC",
-      "fetchedAt": "2026-12-18T23:58:17.505207+00:00",
+      "fetchedAt": "2026-12-19T01:48:57.889710+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "basePrice": 7561.67,
@@ -4846,7 +4846,7 @@
     },
     {
       "symbol": "^IXIC",
-      "fetchedAt": "2026-12-18T23:58:17.542903+00:00",
+      "fetchedAt": "2026-12-19T01:48:58.018584+00:00",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
       "basePrice": 25136.27,
